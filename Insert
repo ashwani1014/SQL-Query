@@ -1,0 +1,6 @@
+show database
+use Ashwani
+create table Ashwnai (
+int roll ,string name,
+int age )
+
